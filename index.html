@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Say Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Simon Say Game</h1>
+    <h2>Press key 'S' or press the 'Start' button to start the GAME</h2>
+    
+    <button class="start">Start</button>
+ 
+    <div class="btn-container">
+
+        <div class="line-one">
+            <div class="btn red" type = "button" id="red"></div>
+            <div class="btn green" type = "button" id="green"></div>
+        </div>
+        <div class="line-two">
+             <div class="btn blue" type = "button" id="blue"></div>
+            <div class="btn yellow" type = "button" id="yellow"></div>
+        </div>
+
+    </div>
+    <h3>Instructions</h3>
+    <div id="instruction">
+        
+        <ol class="instruct" >
+            <li>Press the “Start” button or press the “S” key to begin the game.</li>
+            <li>Watch the sequence of flashing buttons carefully.</li>
+            <li>Try to remember the sequence instead of clicking randomly.</li>
+            <li>Click the buttons in the same order as the sequence.</li>
+            <li>If you click the wrong button, the game is over. Your score is the current level.</li>
+            <li>After game over, press “Start” or “S” to try again.</li>
+        </ol>
+    </div>
+    
+    
+
+
+    <script src="app.js"></script>
+</body>
+</html>
